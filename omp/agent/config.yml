@@ -8,8 +8,8 @@ modelRoles:
   commit: surplus/deepseek-v4.1-flash:low
   slow: surplus/gpt-6.2-sol:auto
   web: web/duckduckgo
-  default: surplus/gpt-6.2-sol
   image: surplus-images/venice-z-image-turbo
+  default: surplus/glm-5.3-flash
 symbolPreset: nerd
 composer:
   shape: claude
@@ -34,9 +34,13 @@ autolearn:
   enabled: false
   autoContinue: true
 display:
-  showTokenUsage: false
   cacheMissMarker: true
   shimmer: kitt
+  usage:
+    items:
+      - turn.time
+      - turn.tokens
+      - turn.cost
 statusLine:
   preset: custom
   separator: slash
