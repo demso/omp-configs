@@ -88,7 +88,7 @@ providers:
         contextWindow: 1050000
         maxTokens: 262144
         headers:
-          X-Min-Discount: '90'
+          X-Min-Discount: '92'
 
       - id: gpt-6-astra
         name: GPT-6 Astra (surplus)
@@ -125,12 +125,3 @@ providers:
         maxTokens: 128000
         headers:
           X-Min-Discount: '98'
-
-      - id: claude-opus-5.5
-        name: Claude Opus 5.5 (surplus)
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1000000
-        maxTokens: 128000
-        headers:
-          X-Min-Discount: '90'
