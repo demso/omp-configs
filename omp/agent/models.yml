@@ -30,26 +30,8 @@ providers:
         input: [ text, image ]
         contextWindow: 1048576
         maxTokens: 131072
-        compat:
-          extraBody:
-            min_discount_pct: 60
-            providers_blocked: [ inferhub ]
-
-      - id: glm-5.4
-        name: GLM 5.4 (surplus)
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1000000
-        maxTokens: 131072
         headers:
-          X-Min-Discount: '78'
-
-      - id: glm-5.3
-        name: GLM 5.3 (surplus)
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1000000
-        maxTokens: 131072
+          X-Min-Discount: '60'
 
       - id: gpt-6.2-sol
         name: GPT-6.2 Sol (surplus)
@@ -75,33 +57,17 @@ providers:
         input: [ text, image ]
         contextWindow: 1048576
         maxTokens: 384000
-        compat:
-          extraBody:
-            min_discount_pct: 60
+        headers:
+          X-Min-Discount: '60'
 
-      - id: kimi-k2.7-code
-        name: Kimi K2.7 Code (surplus)
+      - id: deepseek-v4.1-flash-1214
+        name: DeepSeek V4.1 Flash 1214 (surplus)
         reasoning: true
-        input: [ text ]
-        contextWindow: 262144
-        maxTokens: 262144
-        compat:
-          extraBody:
-            providers_blocked: [ inferhub ]
-            min_discount_pct: 90
-            si_route:
-              objective: price
-
-      - id: minimax-m3
-        name: MiniMax M3 (surplus)
-        reasoning: false
-        input: [ text ]
-        contextWindow: 200000
-        maxTokens: 32768
-        compat:
-          extraBody:
-            min_discount_pct: 80
-
+        input: [ text, image ]
+        contextWindow: 1048576
+        maxTokens: 384000
+        headers:
+          X-Min-Discount: '60'
 
       - id: kimi-k3
         name: Kimi K3 (surplus)
@@ -122,20 +88,7 @@ providers:
         contextWindow: 1050000
         maxTokens: 262144
         headers:
-          X-Min-Discount: '88'
-
-      - id: gpt-5.6-sol
-        name: GPT-5.6 Sol (surplus)
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1050000
-        maxTokens: 128000
-        compat:
-          extraBody:
-            min_discount_pct: 98
-            provider: [ inferhub ]
-            si_route:
-              objective: price
+          X-Min-Discount: '90'
 
       - id: gpt-6-astra
         name: GPT-6 Astra (surplus)
@@ -143,12 +96,8 @@ providers:
         input: [ text, image ]
         contextWindow: 1050000
         maxTokens: 128000
-        compat:
-          extraBody:
-            min_discount_pct: 97
-            provider: [ inferhub ]
-            si_route:
-              objective: price
+        headers:
+          X-Min-Discount: '97'
 
       - id: gpt-6-luna
         name: GPT-6 Luna (surplus)
@@ -156,10 +105,8 @@ providers:
         input: [ text, image ]
         contextWindow: 1050000
         maxTokens: 128000
-        compat:
-          extraBody:
-            providers_blocked: [ inferhub ]
-            min_discount_pct: 60
+        headers:
+          X-Min-Discount: '60'
 
       - id: gpt-6.1-sol
         name: GPT-6.1 Sol (surplus)
@@ -169,12 +116,6 @@ providers:
         maxTokens: 128000
         headers:
           X-Min-Discount: '93'
-        compat:
-          extraBody:
-            min_discount_pct: 93
-            provider: [ inferhub ]
-            si_route:
-              objective: price
 
       - id: gpt-6-sol
         name: GPT-6 Sol (surplus)
@@ -182,82 +123,8 @@ providers:
         input: [ text, image ]
         contextWindow: 1050000
         maxTokens: 128000
-        compat:
-          extraBody:
-            min_discount_pct: 98
-            provider: [ inferhub ]
-            si_route:
-              objective: price
-
-      - id: gemini-3.1-flash-lite
-        name: Gemini 3.1 Flash Lite (surplus)
-        api: openai-completions
-        reasoning: false
-        input: [ text, image ]
-        contextWindow: 1048576
-        maxTokens: 65536
         headers:
-          X-Min-Discount: '75'
-        compat:
-          supportsStore: false
-
-      - id: gemini-3-5-flash
-        name: Gemini 3.5 Flash (surplus)
-        api: openai-completions
-        reasoning: false
-        input: [ text, image ]
-        contextWindow: 1000000
-        maxTokens: 65536
-        headers:
-          X-Min-Discount: '96'
-        compat:
-          supportsStore: false
-
-      - id: qwen3.8-flash
-        name: Qwen3.8 Flash (surplus)
-        api: openai-completions
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1000000
-        maxTokens: 131072
-        headers:
-          X-Min-Discount: '70'
-
-      - id: mistral-large-3
-        name: Mistral Large 3 (surplus)
-        api: openai-completions
-        reasoning: false
-        input: [ text, image ]
-        contextWindow: 256000
-        maxTokens: 32000
-        headers:
-          X-Min-Discount: '75'
-
-      - id: gemini-3.7-flash
-        name: Gemini 3.7 Flash (surplus)
-        api: openai-completions
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1048576
-        maxTokens: 65536
-        headers:
-          X-Min-Discount: '90'
-        compat:
-          supportsStore: false
-          extraBody:
-            providers_blocked: [ inferhub ]
-
-      - id: gemini-3.8-flash
-        name: Gemini 3.8 Flash (surplus)
-        api: openai-completions
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1048576
-        maxTokens: 65536
-        headers:
-          X-Min-Discount: '95'
-        compat:
-          supportsStore: false
+          X-Min-Discount: '98'
 
       - id: claude-opus-5.5
         name: Claude Opus 5.5 (surplus)
@@ -265,27 +132,5 @@ providers:
         input: [ text, image ]
         contextWindow: 1000000
         maxTokens: 128000
-        headers:
-          X-Min-Discount: '90'
-        compat:
-          extraBody:
-            min_discount_pct: 90
-
-      - id: claude-opus-4.6
-        name: Claude Opus 4.6 (surplus)
-        reasoning: true
-        input: [ text, image ]
-        contextWindow: 1000000
-        maxTokens: 128000
-        compat:
-          extraBody:
-            min_discount_pct: 98
-
-      - id: qwen-3-8-max
-        name: Qwen 3.8 Max (surplus)
-        api: openai-completions
-        input: [ text ]
-        contextWindow: 1000000
-        maxTokens: 131072
         headers:
           X-Min-Discount: '90'
