@@ -8,15 +8,15 @@ providers:
         name: JEV 1.13 TypeSafe (surplus decisions)
         contextWindow: 32000
         maxTokens: 4096
-  cheapference:
-    baseUrl: https://api.cheaperinference.com/v1
+  layso:
+    baseUrl: https://api.layso.ai/v1
     api: openai-completions
-    apiKey: CHEAP_API_KEY
+    apiKey: LAYSO_KEY
     models:
-      - id: deepseek-v4-flash-0731
-        name: DS V4 Flash 0731
-      - id: gpt-5.6-luna
-        name: GPT 5.6 Luna
+      - id: gpt-6.2-sol
+        name: GPT-6.2 Sol (layso)
+        reasoning: true
+        input: [ text, image ]
   surplus:
     baseUrl: https://api.surplusintelligence.ai/v1
     api: openai-completions
