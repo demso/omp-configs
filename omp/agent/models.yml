@@ -76,7 +76,7 @@ providers:
         contextWindow: 1050000
         maxTokens: 262144
         headers:
-          X-Min-Discount: '92'
+          X-Min-Discount: '94'
         compat:
           extraBody:
             providers_blocked: [inference.baseten.co, api.fireworks.ai]
@@ -88,7 +88,7 @@ providers:
         contextWindow: 1050000
         maxTokens: 262144
         headers:
-          X-Min-Discount: '92'
+          X-Min-Discount: '95'
 
       - id: gpt-6-astra
         name: GPT-6 Astra (surplus)
